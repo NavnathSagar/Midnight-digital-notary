@@ -12,3 +12,4 @@ for (const sub of ['keys', 'zkir', 'compiler']) {
   fs.cpSync(from, to, { recursive: true });
   console.log(`Copied ${from} -> ${to}`);
 }
+ 
